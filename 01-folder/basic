@@ -1,0 +1,13 @@
+apn ne yha ye sike ki 
+
+1>>>html ==grand parent 
+  2>>> main.jsx = father 
+    3>>> app.jsx = children
+
+html ki file me ek class hai root 
+
+
+main.jsx me apn usi rrot class se dom tree bna rhe hai 
+createRoot(document.getElementById('root')).render(<App />)
+
+usi root me jakar app ko render kar diya 
