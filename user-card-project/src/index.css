@@ -1,0 +1,138 @@
+/* Card ka main container */
+.card {
+  width: 310px;
+  background-color: #31394d; /* Screenshot jaisa dark slate-blue color */
+  border-radius: 12px;
+  padding: 35px 25px;
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  margin: 20px auto;
+}
+
+/* Top Section: Profile Image, Name, Bio, Button */
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 25px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15); /* Beech ki patli line */
+}
+
+.top img {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 18px;
+  background-color: #4a546e; /* Jab tak image load na ho */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.top h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 6px 0;
+  color: #ffffff;
+}
+
+.top h3 {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #7c8397;
+  margin: 0 0 14px 0;
+}
+
+.top p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #d1d5db;
+  margin: 0 0 22px 0;
+  padding: 0 10px;
+}
+
+/* Pink-Purple Gradient Button */
+.top button {
+  background: linear-gradient(90deg, #e83e8c 0%, #8e44ad 100%);
+  color: #ffffff;
+  border: none;
+  padding: 11px 36px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(232, 62, 140, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.top button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(232, 62, 140, 0.5);
+}
+
+/* Down Section: 3 Social Icons & Followers */
+.down {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+}
+
+.social1,
+.social2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+/* Social Media Circular Icons */
+.social1 img,
+.social2 img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 10px;
+  background-color: #ffffff; /* Taaki logos saaf dikhein */
+  margin-bottom: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease;
+}
+
+.social1 img:hover,
+.social2 img:hover {
+  transform: scale(1.08);
+}
+
+.social1 h2,
+.social2 h2 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 3px 0;
+  color: #ffffff;
+}
+
+.social1 p,
+.social2 p {
+  font-size: 11px;
+  color: #7c8397;
+  margin: 0;
+}
+
+
+.cards{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.card{
+  width: 350;
+  margin: 10px;
+}
